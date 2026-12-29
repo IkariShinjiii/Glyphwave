@@ -1,0 +1,25 @@
+Glyphwave License
+
+Copyright (c) 2026 IkariShinjiii. All rights reserved.
+
+You may download, install and use Glyphwave free of charge, on as many
+computers as you like. You may share a link to its official page, and post
+pictures and videos of it in use.
+
+Without written permission you may not:
+
+- sell, rent or redistribute Glyphwave, or offer it as your own;
+- change it, or make other works based on it;
+- decompile or take apart the program, except where the law allows this
+  regardless of what a license says.
+
+Glyphwave contains libraries and a font made by others. They stay under their
+own licenses, which come with the program in its "licenses" folder. Nothing
+here limits the rights those licenses give you.
+
+GLYPHWAVE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. AS FAR AS THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE PROGRAM OR ITS USE.
+
+Glyphwave is not affiliated with Spotify.

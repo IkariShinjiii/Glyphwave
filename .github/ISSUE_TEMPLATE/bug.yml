@@ -1,0 +1,40 @@
+name: Something doesn't work
+description: Tell us what went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see? A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Glyphwave version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Windows + R, type winver, and press Enter.
+      placeholder: Windows 11, 24H2
+    validations:
+      required: true
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics chip
+      description: Task Manager, Performance, GPU. List all of them if there are several.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Paste the end of `%LOCALAPPDATA%\Glyphwave\data\glyphwave.log`. It holds no song titles, but this page is public, so read it first.
+      render: text
