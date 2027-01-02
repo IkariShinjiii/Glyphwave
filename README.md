@@ -4,7 +4,7 @@ Album covers as living ASCII art, moved by the music you are playing.
 
 Glyphwave is a small native Windows app. It takes the cover of the current Spotify song, redraws it in thousands of characters, and lets the lines stream around the subject. Kicks push outward, bass makes the lines swell, and high notes make the light glitter.
 
-**[Download the beta for Windows](https://github.com/IkariShinjiii/Glyphwave/releases/tag/v0.1.1)**: free, no account. It works, but some covers and details still need polish.
+**[Download the beta for Windows](https://github.com/IkariShinjiii/Glyphwave/releases/tag/v0.1.2)**: free, no account. It works, but some covers and details still need polish.
 
 ![A generated cover in Flow mode](docs/images/flow.png)
 
@@ -69,7 +69,7 @@ Clicks go to the desktop then, so use that menu for everything: play, pause, ski
 
 ## Install
 
-Get the installer from the [release page](https://github.com/IkariShinjiii/Glyphwave/releases/tag/v0.1.1) and run it. It installs for your Windows account only, without administrator rights, and removes itself from the Windows app settings. Uninstalling keeps your settings and the log unless you tick the box to delete them.
+Get the installer from the [release page](https://github.com/IkariShinjiii/Glyphwave/releases/tag/v0.1.2) and run it. It installs for your Windows account only, without administrator rights, and removes itself from the Windows app settings. Uninstalling keeps your settings and the log unless you tick the box to delete them.
 
 The installer isn't signed, so Windows SmartScreen may warn about it. To check that your file is the published one, compare the output of `Get-FileHash` in PowerShell with the SHA-256 in the release notes. If you trust it, choose **More info**, then **Run anyway**.
 
